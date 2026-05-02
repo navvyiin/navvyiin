@@ -1,6 +1,38 @@
 # 💫 About Me:
-I am a senior at Bangalore Uni specialising in Earth Sciences and Geoinformatics, transitioning decisively into data science, machine learning, and production-grade AI systems. My work sits at the intersection of statistical modelling, spatial intelligence, and scalable data engineering, with a strong emphasis on real-world deployment rather than isolated experimentation .<br><br>My technical focus includes probabilistic modelling, causal inference, spatial and temporal ML, and end-to-end ML pipelines. I have built production-oriented systems spanning customer intelligence platforms, geospatial risk forecasting, and interactive decision-support tools, integrating explainability, real-time inference, and modular architectures. I am equally comfortable working across Python, SQL, cloud platforms, MLOps workflows, and geospatial stacks.<br><br>With a foundation in spatial statistics, remote sensing, and environmental systems, I bring domain depth to data-driven problems in sustainability, urban risk, and socio-ecological systems. I am particularly interested in generative AI, NLP, agentic systems, and decision-making under uncertainty, and how these can be responsibly applied at scale.<br><br>Beyond technical execution, I value clarity of thought, scientific writing, and cross-disciplinary collaboration. I believe strong systems are built not only with algorithms, but with careful problem framing, rigorous validation, and communication that holds up under scrutiny.<br><br>I am actively preparing for advanced study and research in Data Science and Machine Learning, with the long-term aim of building intelligent systems that meaningfully inform policy, infrastructure, and environmental decision-making.
+**Naval Kishore** · Geospatial Data Scientist · Bangalore, India
 
+I have been a farm hand in the Western Ghats since 2018 — working the agricultural land that borders the forest corridors I now model with satellite imagery and machine learning. That gap between ground and data is where my work lives. Currently a GIS and Data Analyst at NitiVerse Foundation, building ward-level electoral intelligence pipelines, and a final-year undergraduate in Geography and Geoinformatics at Bangalore University (GPA 3.96/4.0).
+
+---
+
+**Technical Focus**
+- Spatial ML — Random Forest classification, GWR, KDE, least-cost corridor modelling, Sentinel-2 and Hansen GFW data pipelines
+- Statistical modelling — probabilistic CLTV, causal uplift, Poisson/NB GLMs, ETS forecasting, Markov chain analysis
+- Data engineering — end-to-end ETL pipelines, FastAPI serving, FAISS vector search, Streamlit/Dash deployment
+- Geospatial stack — Google Earth Engine, GeoPandas, Rasterio, GDAL, QGIS, PostGIS, OSMnx, Folium
+- MLOps — MLflow, Docker, modular production ML architecture, SHAP explainability
+
+---
+
+**Key Projects**
+
+| Project | Stack | What it does |
+|---|---|---|
+| [Chikkamagaluru Agroforestry & HEC Analysis](https://github.com/navyin/chikkamagaluru-agroforestry) | GEE · Scikit-learn · Rasterio · QGIS | Spatial ML pipeline mapping agroforestry encroachment and human-elephant conflict drivers across the Western Ghats |
+| [Land Use Change Detection Dashboard](https://github.com/navyin/land-use-change-detection) | GEE API · MODIS · Chart.js · Python | Full-stack geospatial platform detecting land cover transitions with 10 statistical analyses and live map export |
+| [Chicago Crime Spatial Analysis Platform](https://github.com/navyin/Chicago-Crime-Spatial-Analysis) | GeoPandas · GWR · Dash · Plotly | Modular crime risk modelling system — 46,957 incidents, Moran's I 0.5063, live Streamlit dashboard |
+| [Corporate RFM Analytics Suite](https://github.com/navyin/Customer_Segmentation) | PyTorch · FastAPI · FAISS · SHAP | Customer intelligence platform — 397,884 transactions, CLTV modelling, causal uplift, real-time inference |
+| [Buffer Zone & Overlay GUI](https://github.com/navyin/buffer-overlay-gui) | Streamlit · GeoPandas · OSMnx · Folium | Interactive spatial analysis app for buffer generation and parcel-road intersection detection |
+
+---
+
+**Currently**
+- Coursera: Algorithms @ Stanford Online
+- Preparing graduate applications in Data Science and ML — Fall 2027
+
+---
+
+*Also: Utkarsh Poetry Cohort Member 2025 · debut chapbook forthcoming from Atta Galatta, Bangalore*
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/navvyiin) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/navalkishore2005) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/navvyiin) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:usnavalg@gmail.com) 
