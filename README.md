@@ -1,7 +1,7 @@
 # 💫 About Me:
 **Naval Kishore** · Geospatial Data Scientist · Bangalore, India
 
-I have been a farm hand in the Western Ghats since 2018 — working the agricultural land that borders the forest corridors I now model with satellite imagery and machine learning. That gap between ground and data is where my work lives. Currently a GIS and Data Analyst at NitiVerse Foundation, building ward-level electoral intelligence pipelines, and a final-year undergraduate in Geography and Geoinformatics at Bangalore University (GPA 3.96/4.0).
+I have been a farm hand in the Western Ghats since 2018 — working the agricultural land that borders the forest corridors I now model with satellite imagery and machine learning. That gap between ground and data is where my work lives. Recently graduated with a BSc in Geography and Geoinformatics from Bangalore University (GPA 3.96/4.0), currently a GIS and Data Analyst at NitiVerse Foundation building ward-level electoral intelligence pipelines, and on a gap year actively applying for Fall 2027 graduate programmes in Data Science and ML.
 
 ---
 
@@ -27,12 +27,12 @@ I have been a farm hand in the Western Ghats since 2018 — working the agricult
 ---
 
 **Currently**
-- Coursera: Algorithms @ Stanford Online
-- Preparing graduate applications in Data Science and ML — Fall 2027
+- Gap year — actively applying for Fall 2027 graduate programmes in Data Science and ML
+- GIS and Data Analyst at NitiVerse Foundation — ward-level electoral intelligence for the GBA Mayoral Election
 
 ---
 
-*Also: Utkarsh Poetry Cohort Member 2025 · debut chapbook forthcoming from Atta Galatta, Bangalore*
+*Also: Utkarsh Poetry Fellow 2025-26 (1 of 4 selected) · fellowship anthology digitally published · physical edition forthcoming from Atta Galatta, Bangalore*
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/navvyiin) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/navalkishore2005) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/navvyiin) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:usnavalg@gmail.com) 
