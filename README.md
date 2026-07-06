@@ -18,11 +18,11 @@ I have been a farm hand in the Western Ghats since 2018 — working the agricult
 
 | Project | Stack | What it does |
 |---|---|---|
-| [Chikkamagaluru Agroforestry & HEC Analysis](https://github.com/navyin/chikkamagaluru-agroforestry) | GEE · Scikit-learn · Rasterio · QGIS | Spatial ML pipeline mapping agroforestry encroachment and human-elephant conflict drivers across the Western Ghats |
-| [Land Use Change Detection Dashboard](https://github.com/navyin/land-use-change-detection) | GEE API · MODIS · Chart.js · Python | Full-stack geospatial platform detecting land cover transitions with 10 statistical analyses and live map export |
-| [Chicago Crime Spatial Analysis Platform](https://github.com/navyin/Chicago-Crime-Spatial-Analysis) | GeoPandas · GWR · Dash · Plotly | Modular crime risk modelling system — 46,957 incidents, Moran's I 0.5063, live Streamlit dashboard |
-| [Corporate RFM Analytics Suite](https://github.com/navyin/Customer_Segmentation) | PyTorch · FastAPI · FAISS · SHAP | Customer intelligence platform — 397,884 transactions, CLTV modelling, causal uplift, real-time inference |
-| [Buffer Zone & Overlay GUI](https://github.com/navyin/buffer-overlay-gui) | Streamlit · GeoPandas · OSMnx · Folium | Interactive spatial analysis app for buffer generation and parcel-road intersection detection |
+| [Chikkamagaluru Agroforestry & HEC Analysis]([https://github.com/navyin/chikkamagaluru-agroforestry](https://github.com/navvyiin/Agroforestry-Encroachment-in-Chikkamagaluru.git)) | GEE · Scikit-learn · Rasterio · QGIS | Spatial ML pipeline mapping agroforestry encroachment and human-elephant conflict drivers across the Western Ghats |
+| [Land Use Change Detection Dashboard]([https://github.com/navyin/land-use-change-detection](https://github.com/navvyiin/land-use-change-detection.git)) | GEE API · MODIS · Chart.js · Python | Full-stack geospatial platform detecting land cover transitions with 10 statistical analyses and live map export |
+| [Chicago Crime Spatial Analysis Platform]([https://github.com/navyin/Chicago-Crime-Spatial-Analysis](https://github.com/navvyiin/Chicago-Crime-Spatial-Analysis-and-Forecasting-Platform.git)) | GeoPandas · GWR · Dash · Plotly | Modular crime risk modelling system — 46,957 incidents, Moran's I 0.5063, live Streamlit dashboard |
+| [Corporate RFM Analytics Suite]([https://github.com/navyin/Customer_Segmentation](https://github.com/navvyiin/Customer_Segmentation_RFM.git)) | PyTorch · FastAPI · FAISS · SHAP | Customer intelligence platform — 397,884 transactions, CLTV modelling, causal uplift, real-time inference |
+| [Buffer Zone & Overlay GUI]([https://github.com/navyin/buffer-overlay-gui](https://github.com/navvyiin/Buffer-and-Overlay-GUI.git)) | Streamlit · GeoPandas · OSMnx · Folium | Interactive spatial analysis app for buffer generation and parcel-road intersection detection |
 
 ---
 
