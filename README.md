@@ -1,7 +1,7 @@
 # 💫 About Me:
 **Naval Kishore** · Geospatial Data Scientist · Bangalore, India
 
-I have been a farm hand in the Western Ghats since 2018 — working the agricultural land that borders the forest corridors I now model with satellite imagery and machine learning. That gap between ground and data is where my work lives. Recently graduated with a Bachelors in Geography and Geoinformatics from Bangalore University (GPA 8.18/10.00), currently a GIS and Data Analyst at NitiVerse Foundation building ward-level electoral intelligence pipelines, and on a gap year actively applying for Fall 2027 graduate programmes in Data Science and ML.
+I have been a farm hand in the Western Ghats since 2018 — working the agricultural land that borders the forest corridors I now model with satellite imagery and machine learning. That gap between ground and data is where my work lives. Recently graduated with a Bachelors in Geography and Geoinformatics from Bangalore University (GPA 8.18), currently a GIS and Data Analyst at NitiVerse Foundation building ward-level electoral intelligence pipelines, and on a gap year actively applying for Fall 2027 graduate programmes in Data Science and ML.
 
 ---
 
