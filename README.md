@@ -1,33 +1,37 @@
 # Naval Kishore
 
-Machine learning engineer with a background in Geography and Geoinformatics (Bangalore University, 2026). I build spatial ML systems — land cover classification, corridor and conflict modelling, spatial statistics, forecasting — and I'm applying for Fall 2027 graduate programmes in Data Science / ML.
+Machine Learning Engineer building end-to-end ML and data systems — from raw data to deployed product. Five full-stack platforms shipped in the last year, spanning customer analytics, crime forecasting, environmental monitoring, and civic data infrastructure.
 
-My technical grounding is in geospatial data, but the direction I'm building toward is general machine learning and applied data science — the projects below span environmental modelling, urban crime analytics, and customer intelligence for that reason.
+## What I build
 
-## Featured projects
+I don't stop at a notebook. Every project here goes from data ingestion through modelling to a working, interactive interface — FastAPI backends, Streamlit/Dash frontends, automated PDF/CSV reporting. I care more about whether a system runs than whether a model scores well in isolation.
 
-| Project | Description |
-|---|---|
-| [Agroforestry Encroachment & Human-Elephant Conflict — Chikkamagaluru](https://github.com/navvyiin/agroforestry-encroachment-hec-chikkamagaluru) | Spatial ML mapping agroforestry expansion into elephant corridors and its relationship to conflict incidents |
-| [Land Use Change Detection Dashboard](https://github.com/navvyiin/land-use-change-detection-dashboard) | Full-stack platform running 10 statistical tests on land cover change between two time periods |
-| [Chicago Crime Spatial Analysis & Forecasting Platform](https://github.com/navvyiin/chicago-crime-spatial-analysis-forecasting-platform) | Spatial statistics, GWR, and time-series forecasting on 46,957 filtered incidents from Chicago's public crime data |
-| [Corporate RFM Analytics Suite](https://github.com/navvyiin/corporate-rfm-analytics-suite) | Customer segmentation, probabilistic CLTV, and churn prediction on 397,884 transactions |
-| [Buffer Zone and Overlay Analysis Tool](https://github.com/navvyiin/buffer-zone-overlay-analysis-tool) | Interactive buffer-zone and parcel-road intersection analysis |
+## Featured systems
 
-## Tech I actually use
+- **[Corporate RFM Analytics Suite](#)** — Customer intelligence platform: K-Means
+  segmentation, BG/NBD lifetime-value modelling, churn prediction, and an uplift
+  module, across 397K+ transactions. 7 specialized modules, modular FastAPI +
+  Streamlit architecture.
+- **[Chicago Crime Spatial Analysis & Forecasting](#)** — GLM/Random Forest/GWR
+  ensemble with Exponential Smoothing forecasting on 46,957 incidents; Moran's I
+  = 0.5063, statistically significant hotspot clustering.
+- **[Land Use Change Detection Dashboard](#)** — Full-stack change-detection
+  platform running 10 independent statistical analyses on 446,934 ha of
+  satellite-derived land cover change.
+- **[Agroforestry Encroachment & Human-Elephant Conflict](#)** — Spatial ML
+  research pipeline combining classification, forest-change detection, corridor
+  modelling, and conflict hotspot analysis — grounded in seven years of direct
+  field experience on the land it studies.
+- **[Buffer Zone & Overlay Analysis Tool](#)** — Interactive geospatial utility
+  for buffer-zone and infrastructure-intersection analysis.
 
-**Languages:** Python, SQL, R, Java, JavaScript, Bash
+## How I work
 
-**ML / Statistics:** Scikit-learn, PyTorch, Statsmodels, SHAP, FAISS, Random Forest, GLMs (Poisson/NB), GWR, SVM, K-Means
+I write down what I don't know as carefully as what I do — every README here includes an honest limitations section, not just a features list. I'd rather a reader trust the 80% that's solid than have them discover the 20% that isn't on their own.
 
-**Geospatial:** GeoPandas, Shapely, Rasterio, OSMnx, QGIS, Google Earth Engine, Fiona, Pyproj
+## Background
 
-**Web / APIs:** FastAPI, Streamlit, Dash
+Bachelors in Geography and Geoinformatics, Bangalore University (GPA 8.18/10.0). Currently deepening deep learning, cloud, and MLOps foundations ahead of graduate study in Data Science / Machine Learning / AI, Fall 2027.
 
-**Data & infra:** Pandas, NumPy, PostgreSQL, Docker (basics), AWS & GCP (fundamentals), Git
-
-## Elsewhere
-
-LinkedIn · LeetCode (551 solved) · Kaggle · [Poetry](#)
-
-*Also: Utkarsh Poetry Fellow 2025-26 (1 of 4 selected) · fellowship anthology digitally published · physical edition under discussion*
+LeetCode: 550+ solved (144+ Easy · 309+ Medium · 93+ Hard) · [LinkedIn](#) ·
+[Poetry](#)
