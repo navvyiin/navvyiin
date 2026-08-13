@@ -1,6 +1,6 @@
 # Naval Kishore
 
-Machine Learning Engineer building end-to-end ML and data systems — from raw data to deployed product. Five full-stack platforms shipped in the last year, spanning customer analytics, crime forecasting, environmental monitoring, and civic data infrastructure.
+Machine Learning Engineer building end-to-end ML and data systems — from raw data to deployed product. Six full-stack platforms shipped in the last year, spanning customer analytics, crime forecasting, environmental monitoring, and civic data infrastructure.
 
 ## What I build
 
@@ -8,6 +8,13 @@ I don't stop at a notebook. Every project here goes from data ingestion through 
 
 ## Featured systems
 
+- [**Constituency Governance & Intelligence Platform**](https://github.com/navvyiin#) — 
+  Enterprise MP office operating system: India's full electoral-administrative hierarchy 
+  (PC → AC → Taluk → Hobli → GP) as a versioned spatial index, area-scoped geographic 
+  RBAC proven against adversarial scenarios, nine Domain-Driven Design bounded contexts 
+  (Clean/Hexagonal Architecture), Leaflet hierarchical map explorer, and a bulk import 
+  pipeline with column-mapping validation and dry-run/commit state machine. 
+  Stack: Flask · GeoPandas · Leaflet · HTMX · PostgreSQL/PostGIS.
 - **[Corporate RFM Analytics Suite](#)** — Customer intelligence platform: K-Means
   segmentation, BG/NBD lifetime-value modelling, churn prediction, and an uplift
   module, across 397K+ transactions. 7 specialized modules, modular FastAPI +
