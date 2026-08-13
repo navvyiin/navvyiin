@@ -40,5 +40,5 @@ I write down what I don't know as carefully as what I do — every README here i
 
 Bachelors in Geography and Geoinformatics, Bangalore University (GPA 8.18/10.0). Currently deepening deep learning, cloud, and MLOps foundations ahead of graduate study in Data Science / Machine Learning / AI, Fall 2027.
 
-LeetCode: 550+ solved (144+ Easy · 309+ Medium · 93+ Hard) · [LinkedIn](#) ·
+LeetCode: 582 solved (154 Easy · 326 Medium · 102 Hard) · Rank 148,397 (As of 08 . 13 . 2026) · 100 Days Badge 2026 · [LinkedIn](#) ·
 [Poetry](#)
