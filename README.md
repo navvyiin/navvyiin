@@ -38,7 +38,7 @@ I write down what I don't know as carefully as what I do — every README here i
 
 ## Background
 
-Bachelors in Geography and Geoinformatics, Bangalore University (GPA 8.18/10.0). Currently deepening deep learning, cloud, and MLOps foundations ahead of graduate study in Data Science / Machine Learning / AI, Fall 2027.
+Bachelors in Geography and Geoinformatics, Bangalore University (GPA: 8.21/10.00 | First Class Exemplary | A+ Grade | Top 10% of cohort). Currently deepening deep learning, cloud, and MLOps foundations ahead of graduate study in Data Science / Machine Learning / AI, Fall 2027.
 
-LeetCode: 582 solved (154 Easy · 326 Medium · 102 Hard) · Rank 148,397 (As of 08 . 13 . 2026) · 100 Days Badge 2026 · [LinkedIn](#) ·
-[Poetry](#)
+LeetCode: 587 solved (156 Easy · 328 Medium · 103 Hard) · Rank 146,839 (As of 08 . 18 . 2026) · 100 Days Badge 2026 · [LinkedIn](https://www.linkedin.com/in/navalkishore2005/#) ·
+[Poetry](https://usnavalgowda.wixsite.com/poetry#)
