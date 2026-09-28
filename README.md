@@ -21,6 +21,6 @@ I write down what I don't know as carefully as what I do. Every README here incl
 
 ## Background
 
-Bachelor of Science, double majoring in Geography and Geoinformatics, Bangalore University (GPA: 8.21/10.00, First Class Exemplary, A+, Top 10% of cohort). Currently deepening deep learning, cloud, and MLOps foundations ahead of graduate study in Data Science, Machine Learning, or AI, Fall 2027.
+Bachelor of Science, double majoring in Geography and Geoinformatics, Bangalore University (GPA: 8.21/10.00, First Class Exemplary, A+, Top 10% of cohort). Currently deepening deep learning, cloud, and MLOps foundations ahead of landing a role in these fields.
 
 LeetCode: 605 solved (161 Easy, 338 Medium, 106 Hard), Global Rank 138,164, 4 badges — most recent 100 Days Badge 2026 (as of 05/09/2026). [LinkedIn](https://linkedin.com/in/navalkishore2005) | [Poetry](https://usnavalgowda.wixsite.com/poetry)
