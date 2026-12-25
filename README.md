@@ -1,26 +1,25 @@
 # Naval Kishore
-
-Data scientist building end-to-end ML and data systems, from raw data to deployed product. Six full-stack platforms shipped in the past fifteen months across customer analytics, crime forecasting, environmental monitoring, and civic data infrastructure.
-
-## What I build
-
-I don't stop at a notebook. Every project here goes from data ingestion through modelling to a working, interactive interface: FastAPI or Flask backends, Streamlit or Dash frontends, automated PDF and CSV reporting. A model that scores well in isolation but doesn't ship isn't finished.
-
-## Featured systems
-
-- [Constituency Governance and Intelligence Platform](https://github.com/navvyiin/Political-Constituency-Governance-Platform.git): Enterprise MP office operating system built on Domain-Driven Design across nine bounded contexts. Covers India's full electoral-administrative hierarchy (PC to GP) as a versioned spatial index, area-scoped geographic access control proven against adversarial test scenarios, a Leaflet hierarchical map explorer, and a bulk import pipeline with validation and dry-run/commit stages. Stack: Flask, GeoPandas, Leaflet, HTMX, PostgreSQL/PostGIS.
-- [Corporate RFM Analytics Suite](https://github.com/navvyiin/Customer_Segmentation_RFM.git): Customer intelligence platform with K-Means segmentation, BG/NBD lifetime-value modelling, churn prediction, and an exploratory uplift module across 397K+ transactions. Seven specialized modules, modular FastAPI + Streamlit architecture.
-- [Chicago Crime Spatial Analysis and Forecasting](https://github.com/navvyiin/Chicago-Crime-Spatial-Analysis-and-Forecasting-Platform.git): GLM, Random Forest, and GWR ensemble with Exponential Smoothing forecasting on 46,957 incidents. Moderate spatial autocorrelation (Moran's I = 0.5063, p < 0.0001) with statistically significant local hotspot clustering.
-- [Land Use Change Detection Dashboard](https://github.com/navvyiin/land-use-change-detection.git): Full-stack change detection platform running 10 independent statistical analyses on 446,934 ha of satellite-derived land cover data.
-- [Agroforestry Encroachment and Human-Elephant Conflict](https://github.com/navvyiin/Agroforestry-Encroachment-in-Chikkamagaluru.git): Spatial ML research pipeline combining classification, forest-change detection, corridor modelling, and conflict hotspot analysis, grounded in seven years of direct field experience on the land it studies.
-- [Buffer Zone and Overlay Analysis Tool](https://github.com/navvyiin/Buffer-and-Overlay-GUI.git): Interactive geospatial utility for buffer-zone and infrastructure-intersection analysis.
-
-## How I work
-
-I write down what I don't know as carefully as what I do. Every README here includes an honest limitations section, not just a features list. I'd rather a reader trust the 80% that's solid than discover the 20% that isn't on their own.
-
+ 
+Machine learning and data systems on business, civic, spatial and satellite data.
+Analyst Trainee at Cognizant, Bengaluru (since December 2026).
+ 
+## Systems
+- [Constituency Governance Platform](https://github.com/navvyiin/Political-Constituency-Governance-Platform.git): nine DDD bounded contexts, versioned PC-to-GP spatial index, adversarially tested geographic access control, dry-run/commit imports. Flask, GeoPandas, PostGIS, Leaflet, HTMX.
+- [Customer Intelligence (RFM)](https://github.com/navvyiin/Customer_Segmentation_RFM.git): 397,884 transactions, K-Means, BG/NBD, SHAP, FAISS, FastAPI + Streamlit. Uplift module is exploratory.
+- [Chicago Crime Forecasting](https://github.com/navvyiin/Chicago-Crime-Spatial-Analysis-and-Forecasting-Platform.git): 46,957 incidents, moderate Moran's I 0.5063 (p < 0.0001), GLMs, Random Forest, GWR.
+- [Land Use Change Detection](https://github.com/navvyiin/land-use-change-detection.git): ten change statistics over 446,934 ha of MODIS to Dynamic World class transitions.
+- [Human-Elephant Conflict, Chikkamagaluru](https://github.com/navvyiin/Agroforestry-Encroachment-in-Chikkamagaluru.git): Sentinel-2 classification and corridor bottlenecks on land I have worked since March 2018.
+- [PHANTOM](https://github.com/navvyiin/phantom.git) (in progress): Sentinel-1 SAR vessel detection and AIS association; full xView3 scene run, 159 tests; accuracy not yet reported.
+- [Buffer and Overlay Tool](https://github.com/navvyiin/Buffer-and-Overlay-GUI.git): parcel-road intersection with OSM input and UTM-accurate buffers.
+ 
+## Ongoing question
+Do SHAP explanations transfer across countries as well as predictions do? World Bank Global Findex, 141 countries, fixed sample size, 1 to 16 source countries.
+ 
+## How I report
+Each project states what was measured, what was not, and what would change the conclusion.
+ 
 ## Background
-
-Bachelor of Science, double majoring in Geography and Geoinformatics, Bangalore University (GPA: 8.21/10.00, First Class Exemplary, A+, Top 10% of cohort). Currently deepening deep learning, cloud, and MLOps foundations ahead of landing a role in these fields.
-
-LeetCode: 605 solved (161 Easy, 338 Medium, 106 Hard), Global Rank 138,164, 4 badges — most recent 100 Days Badge 2026 (as of 05/09/2026). [LinkedIn](https://linkedin.com/in/navalkishore2005) | [Poetry](https://usnavalgowda.wixsite.com/poetry)
+BSc Geography & Geoinformatics, Minor in Finance, Bangalore University: 8.21/10, First Class Exemplary, top 10%.
+LeetCode: 714 solved (187 E / 394 M / 133 H), rank 98,864 (As of 12 . 25 . 2026), 200 Days Badge 2026.
+ 
+[LinkedIn](https://www.linkedin.com/in/navalkishore2005/) | [Poetry](https://usnavalgowda.wixsite.com/poetry)
