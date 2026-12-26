@@ -20,6 +20,6 @@ Each project states what was measured, what was not, and what would change the c
  
 ## Background
 BSc Geography & Geoinformatics, Minor in Finance, Bangalore University: 8.21/10, First Class Exemplary, top 10%.
-LeetCode: 714 solved (187 E / 394 M / 133 H), rank 98,864 (As of 12 . 25 . 2026), 200 Days Badge 2026.
+LeetCode: 715 solved (188 E / 394 M / 133 H), rank 98,864 (As of 12 . 26 . 2026), 200 Days Badge 2026.
  
 [LinkedIn](https://www.linkedin.com/in/navalkishore2005/) | [Poetry](https://usnavalgowda.wixsite.com/poetry)
